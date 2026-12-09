@@ -1,15 +1,5 @@
 function solution(nums) {
-    let arr = [];
+    const types = new Set(nums).size;
     
-    for (const num of nums) {
-        if (!arr.includes(num)) {
-            arr.push(num);
-        }
-    }
-    
-    if (arr.length >= nums.length / 2) {
-        return nums.length / 2;
-    } else {
-        return arr.length;
-    }
+    return Math.min(types, nums.length / 2);
 }
